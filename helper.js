@@ -110,7 +110,20 @@ function closeCarDetails(thisEl, scrollAnimation = false) {
 	}
 }
 
-function openCars() {
+function openEngines() {
+
+	$(".close-details-button").each(function() {
+		closeCarDetails($(this), false);
+	});
+
+	showFirstCarDetails();
+
+	//nav links
+	$(".nav-link").removeClass("active");
+	$(".nav-link.engines").addClass("active");
+}
+
+/*function openCars() {
 
 	$(".close-details-button").each(function() {
 		closeCarDetails($(this), false);
@@ -122,6 +135,19 @@ function openCars() {
 	$(".nav-link").removeClass("active");
 	$(".nav-link.cars").addClass("active");
 }
+
+function openBikes() {
+
+	$(".close-details-button").each(function() {
+		closeCarDetails($(this), false);
+	});
+
+	showFirstCarDetails();
+
+	//nav links
+	$(".nav-link").removeClass("active");
+	$(".nav-link.bikes").addClass("active");
+}*/
 
 function openDrift() {
 	$("section").hide();
