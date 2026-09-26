@@ -135,7 +135,6 @@ function openDrift() {
 function openVideogames() {
 	$("section").hide();
 	$("section.videogames").show();
-	$("section.programmer").show();
 
 	//nav links
 	$(".nav-link").removeClass("active");
@@ -146,7 +145,8 @@ function openAbout() {
 	$("section").hide();
 	$("section.presentation").show();
 	$("section.services").show();
-	$("section.location").show();
+	//$("section.location").show();
+	$("section.programmer").show();
 
 	//nav links
 	$(".nav-link").removeClass("active");
