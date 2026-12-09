@@ -634,3 +634,44 @@ body.dark .rounded {
   bottom: 0;
 }
 
+/* SOLD */ 
+
+.card-img {
+  position: relative;
+  display: inline-block;
+  overflow: hidden; /* Taglia le punte della fascia che escono dalla foto */
+}
+
+/*.card-img img {
+  display: block;
+  width: 100%;
+  height: auto;
+}*/
+
+.card-img .sold {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.45); /* Oscura leggermente la foto */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-img .sold span {
+  background-color: rgba(0, 0, 0, 0.6); /* Sfondo rosso semitrasparente */
+  color: rgb(217, 83, 79);
+  border: 2px solid rgb(217, 83, 79);
+  border-radius: 50px;
+  font-size: 3rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  width: 150%; /* Più largo della foto per coprire la diagonale */
+  text-align: center;
+  padding: 0;
+  transform: rotate(-25deg); /* Inclina la scritta */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}

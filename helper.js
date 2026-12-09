@@ -70,7 +70,7 @@ function showFirstCarDetails(showAll = false) {
 	$("section.cars").show();
 	//$("section.cars .card").parent().show();
 	$("section.cars .card").parent().each(function(index, element) {
-		if (showAll || index < 6) { $(this).show(); }
+		if (showAll || index < 9) { $(this).show(); }
 		else { $(this).hide(); }
 	});
 }

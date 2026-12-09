@@ -15,6 +15,8 @@ Story and portfolio of Max Romagnoli
 ## Videogames
 
 ### Global Game Jam
+- [Mazapégul Quest](https://www.maxromagnoli.com#MazapegulQuest) (2027), theme: "Mask"
+- [ZanzAttack](https://www.maxromagnoli.com#ZanzAttack) (2025), theme: "Bubbles"
 - [No Sense Party](https://www.maxromagnoli.com#NoSenseParty) (2024), theme: "Make me Laugh"
 - [Antigravity Trees](https://www.maxromagnoli.com#AntigravityTrees) (2023), theme: "Roots"
 - [Bipolar Hamsters](https://www.maxromagnoli.com#bBipolarHamsters) (2022), theme: "Duality"
@@ -41,7 +43,6 @@ Story and portfolio of Max Romagnoli
 - [Linkedin](https://it.linkedin.com/in/max-romagnoli?trk=public_profile_browsemap-profile)
 - [Steam](https://steamcommunity.com/id/maxromagnoli/)
 - [Telegram](https://t.me/maxromagnoli)
-- <a href="skype:maxromagnoli?chat" title="Skype" target="_blank">Skype</a>
 - [Unity Asset Store](https://assetstore.unity.com/publishers/30573)
 - [Thingiverse](https://www.thingiverse.com/maxromagnoli/designs)
 - [Subito](https://www.subito.it/utente/16659770)
